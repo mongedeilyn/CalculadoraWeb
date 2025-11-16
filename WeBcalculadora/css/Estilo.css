@@ -1,22 +1,21 @@
-﻿/* Estilos generales del cuerpo */
+﻿
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f4f7f6; /* Fondo gris muy claro */
+    background-color: #f2f2f2;
     display: flex;
-    justify-content: center; /* Centrar horizontalmente */
-    align-items: center; /* Centrar verticalmente */
-    min-height: 100vh; /* Ocupar el 100% de la altura de la ventana */
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh; 
     margin: 0;
 }
 
-/* Contenedor del formulario (la capa que lo envuelve) */
 #form1 {
-    background-color: #ffffff; /* Fondo blanco para el formulario */
+    background-color: #ffffff; 
     padding: 40px;
-    border-radius: 12px; /* Esquinas redondeadas suaves */
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Sombra elegante */
+    border-radius: 12px; 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); 
     width: 100%;
-    max-width: 400px; /* Ancho máximo para que no se extienda demasiado */
+    max-width: 400px; 
     box-sizing: border-box;
 }
 
@@ -26,11 +25,11 @@ body {
         flex-direction: column; /* Apilar elementos verticalmente */
     }
 
-/* Estilos para las etiquetas (Usuario, Contraseña) */
-.aspNetDisabled, /* Para asegurar que el estilo aplique bien a los controles de ASP.NET */
+
+.aspNetDisabled, 
 label {
     margin-bottom: 5px;
-    font-weight: 600; /* Texto de etiqueta semi-negrita */
+    font-weight: 600; /
     color: #333;
     font-size: 1.1em;
 }
@@ -40,7 +39,7 @@ input[type="text"],
 input[type="password"] {
     padding: 12px;
     margin-bottom: 20px;
-    border: 1px solid #ccc;
+    border: 1px solid #bbb; /* Borde neutro */
     border-radius: 6px;
     font-size: 1em;
     transition: border-color 0.3s ease, box-shadow 0.3s ease;
@@ -51,12 +50,12 @@ input[type="password"] {
     input[type="password"]:focus {
         border-color: #007bff; /* Borde azul al enfocar */
         box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
-        outline: none; /* Quitar el contorno predeterminado del navegador */
+        outline: none;
     }
 
 /* Estilos para el botón de Iniciar Sesión */
 #btnIniciarSesion {
-    background-color: #007bff; /* Color primario azul */
+    background-color: #007bff; /* Azul neutro */
     color: white;
     padding: 12px 20px;
     border: none;
@@ -70,12 +69,17 @@ input[type="password"] {
 
     /* Efecto al pasar el cursor sobre el botón */
     #btnIniciarSesion:hover {
-        background-color: #0056b3; /* Un azul más oscuro */
-        transform: translateY(-2px); /* Un pequeño levantamiento */
+        background-color: #28a745; /* Verde al pasar o marcar */
+        transform: translateY(-2px);
     }
 
+    /* Efecto al presionar o mantener enfocado */
+    #btnIniciarSesion:active,
+    #btnIniciarSesion:focus {
+        background-color: #28a745; /* Verde marcado */
+        transform: scale(0.98);
+    }
 
 br {
     display: none;
 }
-
